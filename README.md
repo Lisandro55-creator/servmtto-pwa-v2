@@ -1,2 +1,2 @@
 # servmtto-climatizacion-pwa
-Control de Equipos de Refrigeración y Climatización
+Control de Equipos de Refrigeración y Climatización v2
